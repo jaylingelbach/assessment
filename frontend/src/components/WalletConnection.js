@@ -1,4 +1,3 @@
-import React from 'react';
 import './WalletConnection.css';
 
 const WalletConnection = ({ account, isConnected, onConnect, onDisconnect }) => {
@@ -29,5 +28,7 @@ const WalletConnection = ({ account, isConnected, onConnect, onDisconnect }) => 
 };
 
 export default WalletConnection;
+
+
 
 
